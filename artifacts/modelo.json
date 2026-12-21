@@ -1,0 +1,61 @@
+{
+  "version": "v1",
+  "tipo": "StandardScaler + Ridge",
+  "caracteristicas": [
+    "precio",
+    "promocion",
+    "ventas_ayer",
+    "promedio_7_dias",
+    "fin_de_semana"
+  ],
+  "media": [
+    250.70833333333334,
+    0.33541666666666664,
+    48.114583333333336,
+    48.080354166666666,
+    0.28541666666666665
+  ],
+  "escala": [
+    33.73175947415465,
+    0.47213591940127675,
+    9.22730300032042,
+    4.711524332269332,
+    0.4516126582100589
+  ],
+  "coeficientes": [
+    -3.3262725479494413,
+    4.76290369460736,
+    1.6631007382568006,
+    1.4410391399621405,
+    3.8371339801345687
+  ],
+  "intercepto": 48.16458333333333,
+  "rangos_entrenamiento": {
+    "precio": {
+      "min": 200.0,
+      "max": 300.0
+    },
+    "promocion": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "ventas_ayer": {
+      "min": 20.0,
+      "max": 75.0
+    },
+    "promedio_7_dias": {
+      "min": 32.1429,
+      "max": 59.5714
+    },
+    "fin_de_semana": {
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "entrenado_con": {
+    "python": "3.13.18",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  }
+}

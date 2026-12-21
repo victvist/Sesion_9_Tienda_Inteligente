@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "filas": 600,
+  "entrenamiento": 480,
+  "prueba": 120,
+  "MAE": 5.073824474694689,
+  "RMSE": 6.250214194098639,
+  "R2": 0.5759917302584621,
+  "MAE_referencia_ayer": 8.841666666666667,
+  "fecha_utc": "2026-12-21T21:38:28.512946+00:00",
+  "semilla": 42,
+  "alpha_ridge": 1.0,
+  "entrenamiento_hasta": "2026-05-02",
+  "prueba_desde": "2026-05-03",
+  "tipo_evaluacion": "Un día por adelantado, con historial real disponible.",
+  "datos": "Sintéticos; finalidad didáctica."
+}
